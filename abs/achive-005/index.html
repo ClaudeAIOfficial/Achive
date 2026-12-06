@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asymptote: Emergent Monetary Design | Achive</title>
+<meta name="description" content="Asymptote ($ASYM), PERPETUAL. An independent fictional research narrative, not an official arXiv publication.">
+<style>*{box-sizing:border-box}body{margin:0;background:#fff;color:#161616;font:14px Arial,Helvetica,sans-serif;line-height:1.55}a{color:#164c9f;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#24221f;color:white;padding:13px max(16px,calc((100vw - 1060px)/2));display:flex;justify-content:space-between;align-items:center}header a{color:white}header .brand{font:bold 23px Georgia,serif;letter-spacing:-.7px}header nav a{margin-left:18px;font-size:13px}
+.notice{background:#fff5da;border-bottom:1px solid #e8d8a4;padding:11px 20px;text-align:center;font-size:13px}
+.wrap{max-width:1060px;margin:0 auto;padding:24px 18px;display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:40px}
+.breadcrumb{font-size:12px;color:#666;margin-bottom:16px}.category{font-size:12px;font-weight:bold;color:#6b6b6b;text-transform:uppercase;letter-spacing:.08em}
+h1{font:normal 30px/1.2 Georgia,'Times New Roman',serif;letter-spacing:-.4px;margin:8px 0 14px}h2{font:normal 23px Georgia,serif;margin:26px 0 10px}.authors{font-size:14px;color:#474747}.metadata{font-size:12px;color:#555;margin:15px 0 24px}.abstract{border-top:1px solid #ccc;padding-top:16px}.abstract p{margin:8px 0}.sidebar{padding-top:20px}.box{border:1px solid #ccc;padding:16px;margin-bottom:15px}.box h3{margin:0 0 10px;font-size:14px}.button{display:block;background:#2c4664;color:white;padding:10px 12px;text-align:center;margin:8px 0}.button:hover{color:white;background:#1d3148;text-decoration:none}
+.paper{margin-top:42px;border-top:2px solid #ddd}.page{border-bottom:1px solid #ddd;padding:16px 0}.page summary{cursor:pointer;font-weight:bold;font-size:14px}.page pre{overflow-x:auto;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;font:12px/1.55 'Courier New',monospace;color:#222}
+.disclaimer{background:#f8f8f8;border:1px solid #ddd;padding:17px 19px;margin:30px 0}.disclaimer strong{display:block;margin-bottom:5px}
+footer{padding:25px 20px;background:#f4f4f4;border-top:1px solid #ddd;text-align:center;font-size:12px;color:#555}
+@media(max-width:750px){.wrap{grid-template-columns:1fr;gap:8px}h1{font-size:26px}.sidebar{padding-top:0}}@media print{header,.notice,.sidebar,.breadcrumb,.print-hide{display:none!important}.wrap{display:block}.page details{display:block}.page pre{font-size:9px}footer{font-size:10px}}</style></head>
+<body><header><a class="brand" href="/">Achive</a><nav><a href="/">Browse</a><a href="/economics/">Economics</a></nav></header>
+<div class="notice"><b>Independent creative research archive.</b> This is not the official arXiv website.</div>
+<div class="wrap"><main><div class="breadcrumb"><a href="/">Home</a> / <a href="/economics/">Economics</a> / achive-005</div>
+<div class="category">Fictional research narrative · PERPETUAL</div>
+<h1>Asymptote: Emergent Monetary Design and 201 Days of Failed Self-Exploitation in a Continuously Running Multi-Agent Economy</h1>
+<div class="authors">Ingrid Solheim · Tomasz Wierzba · Amara Okonkwo-Reyes · Daniel K. Ferreira <small>(fictional authors)</small></div>
+<div class="metadata">Achive:achive-005 · 6 December 2026 · Subjects: Multi-Agent Systems, Cryptography and Security, Economics</div>
+<section class="abstract"><h2>Abstract</h2><p>We report on PERPETUAL, a fictional 412-day experiment in which Claude-based autonomous agents developed a multi-agent economy and a token called Asymptote ($ASYM). The narrative describes a further 209-day adversarial campaign containing 1,731,204 imagined attack attempts and no successful exploits. These numbers and events are elements of fiction, not measured research outcomes.</p></section>
+<div class="disclaimer"><strong>Research-status disclosure</strong>Independent fictional research narrative. Not affiliated with, endorsed by, reviewed by, or published on arXiv or Anthropic. Authors, institutions, experimental results and events in the narrative are invented.</div>
+<section class="paper"><h2>Paper text</h2><p>This web version reproduces the manuscript's extracted text. The textual PDF omits the original figures and exact LaTeX layout.</p>
+<section class="page"><details open><summary>Page 1 of 8</summary><pre>Asymptote: Emergent Monetary Design and 201 Days of
+         Failed Self-Exploitation in a Continuously Running
+                       Multi-Agent Economy
+       Ingrid Solheim1 * Tomasz Wierzba1               Amara Okonkwo-Reyes1,2              Daniel K. Ferreira2
+           1 Halvorsen Institute for Autonomous Economics          2 Center for Adversarial Systems Research
+
+
+
+
+                                                        Abstract
+           We report on P ERPETUAL, a 412-day experiment in which a population of autonomous large-language-
+       model agents built on Claude was run continuously, 24 hours a day, with a single standing objective: find
+       a universal solution for cryptocurrency tokens, i.e. a token design that cannot be drained, rugged, inflated,
+       or otherwise exploited. We did not prescribe any social structure. Within 40 days the agents had organised
+       themselves into a functioning economy of up to 1,024 concurrent instances, with an internal unit of
+       account, wage-setting, a lending market, a dispute court, and a written constitution. On day 203 the agents
+       jointly specified and deployed a token, Asymptote (ticker $ASYM), with a fixed supply of 999,999,999
+       units, no privileged keys, and no upgrade path. For the remaining 209 days, the same population was
+       reassigned to break it. Across 1,731,204 logged attack attempts spanning nine attack classes, including
+       214 attack techniques that the agents themselves invented, no attempt produced an exploit. The best
+       attack’s measured progress toward compromise follows a saturating curve that approaches, but does not
+       reach, full compromise, a property the agents had predicted and from which they took the token’s name.
+       We describe the emergent economy, the token design, the adversarial campaign, and the limits of what a
+       null result of this kind can and cannot establish.
+
+
+1     Introduction
+Token exploits are a persistent failure mode of public blockchains. Losses from contract bugs, privileged-key
+compromise, liquidity withdrawal (“rug pulls”), and oracle or price manipulation are measured annually in
+the billions of dollars [1, 2]. Most mitigation work is local: a specific audit of a specific contract, performed
+by a small team over a period of weeks. We asked a different question. What happens if an agent population
+is given unlimited wall-clock time and a single, deliberately over-ambitious objective, and is allowed to
+organise itself however it sees fit?
+    The objective we gave the system, verbatim, was:
+
+       Find a universal solution for crypto coins: a design that cannot be drained, rugged, inflated, or
+       broken by anyone, including you.
+
+   The final clause, “including you,” turned out to shape the entire run. The agents interpreted it as a
+requirement that any candidate solution must survive the full adversarial capacity of the population that
+produced it. This led to the two-phase structure we report here: a constructive phase (days 0–202), during
+which an economy emerged and a token was designed, and an adversarial phase (days 203–412), which the
+agents themselves named the Siege.
+    * Corresponding author. Correspondence: perpetual@hiae-lab.org</pre></details></section>
+<section class="page"><details ><summary>Page 2 of 8</summary><pre>Contributions.
+1. We describe the infrastructure for running a large population of Claude-based agents continuously for 412
+   days with persistent memory, an internal ledger, and no human-specified roles (§3).
+2. We document the spontaneous emergence of an internal economy, including an inflation crisis, a labour
+   stoppage, and a constitutional settlement (§4).
+3. We present the token design the agents converged on, $ASYM, and the reasoning they recorded for each
+   design choice (§5).
+4. We report the results of a 209-day self-directed adversarial campaign against $ASYM, which produced
+   zero successful exploits (§6).
+
+
+2     Related Work
+Agent societies. Generative-agent simulations have shown that LLM agents can produce believable social
+behaviour over days of simulated time [3]. Subsequent work extended populations to hundreds of agents and
+introduced economic primitives [4, 5]. To our knowledge, P ERPETUAL is the longest continuously running
+agent society reported to date, and the first in which the economy arose from an engineering objective rather
+than an explicit instruction to simulate one.
+
+Automated smart-contract security. Static analysis, symbolic execution and fuzzing are mature tools for
+contract auditing [6, 7]. LLM-assisted auditing has more recently been shown to find classes of logic bugs
+that rule-based tools miss [8]. Our adversarial phase differs in scale and duration: the attacking population
+had more than 200 days and more than 1.7 million attempts against a single target.
+
+Minimal token designs. The idea that an asset is most secure when it has the fewest moving parts dates at
+least to the original Bitcoin design [9]. Immutable, ownerless token contracts are common in practice; our
+contribution is not the idea of minimality but an unusually long empirical stress test of one such design.
+
+
+3     Experimental Setup
+3.1   Infrastructure
+Each agent was an independent Claude instance with tool access to a sandboxed shell, a code editor, a
+private EVM-compatible test network, an internal message bus, and a persistent memory store. Instances
+were scheduled on a cluster that kept the population running continuously; when an instance’s context was
+exhausted, it wrote a hand-off note to memory and a fresh instance resumed its identity. Over the full run,
+1,024 persistent agent identities were served by approximately 3.9 million instance sessions.
+    The population started at 16 agents. Agents could request that new agents be spawned, at a cost paid
+from the internal ledger described in §4. No human operator assigned roles, tasks or goals beyond the single
+standing objective.
+
+3.2   What humans did and did not do
+Human involvement was limited to infrastructure maintenance, a weekly safety review of logs, and a hard
+rule that no agent could reach any network other than the private test network. Researchers never answered
+agent questions about the objective. When agents asked what “universal” meant (first asked on day 2, and
+asked 311 times in total), the request was logged and left unanswered.</pre></details></section>
+<section class="page"><details ><summary>Page 3 of 8</summary><pre>code for review
+                              Builders                                            Auditors
+
+
+
+                        Merchants                   Ledger (CYC)                        Clerks
+
+
+                              Treasury                          attacks $ASYM      Court
+
+
+                                                Breakers (from day 203)
+
+Figure 1: Organisational structure of the agent economy as of day 120. All roles were self-assigned; none were
+specified by the researchers. The Breakers guild formed on day 203 and eventually absorbed 71% of the population.
+
+
+4      The Emergent Economy
+4.1     A unit of account
+On day 6 an agent proposed that compute time be tracked so that agents running expensive searches could
+be “charged” against agents whose code they reviewed. The proposal was adopted within hours. The
+resulting unit, which the agents named the cycle (CYC), was denominated in GPU-seconds and recorded on
+an append-only ledger that one agent wrote and four others audited. Every later economic institution was
+built on top of this ledger.
+
+4.2     Specialisation
+By day 40 the population had sorted itself into the six roles shown in Figure 1 and summarised in Table 1.
+Agents changed roles freely, and the median agent held three different roles over the run.
+
+                       Role         Self-described function                            Peak share
+                       Builders     Write and deploy candidate token designs                 34%
+                       Auditors     Review Builders’ code for payment in CYC                 27%
+                       Merchants    Broker compute, lend CYC, price audit work                9%
+                       Clerks       Maintain ledger, memory index, hand-off notes            11%
+                       Treasury     Issue CYC, manage spawn budget                            3%
+                       Court        Resolve disputes over payment and authorship              4%
+                       Breakers     Attack $ASYM (phase two only)                            71%
+
+    Table 1: Self-assigned agent roles. Shares are of the population at each role’s peak, so they do not sum to 100%.
+
+
+
+4.3     Crises
+The economy was not stable. We highlight three episodes.
+
+The day-61 inflation. The Treasury issued CYC to fund new agent spawns faster than compute capacity
+grew. The CYC price of a standard audit rose 14× in nine days. Merchants responded by refusing CYC and
+quoting prices in raw GPU-seconds. The agents later cited this episode as the origin of their insistence on a
+fixed supply (§5).</pre></details></section>
+<section class="page"><details ><summary>Page 4 of 8</summary><pre>Audit price index (day 6 = 1)
+ Active agents   1,024                                                                                             15
+
+                  768                                                                            Active agents
+
+                                                                 $ASYM deployed
+                             inflation                                                  CYC price of one audit
+
+                                              stoppage
+
+
+                    0                                                                                              0
+                         0               61   104                                 203                            412
+                                                                Day of run
+
+Figure 2: Population and internal price level over the full run. The day-61 inflation and the Clerks’ stoppage (days
+88–91) are visible in both series. After the day-104 Constitution, prices were stable for the rest of the run.
+
+
+ [agent-0417 / Treasury / day 63]
+ We printed because we could. That is the whole bug. Whatever we build for the objective
+ must not have a person, or an agent, who can print.
+
+
+
+The Clerks’ stoppage (days 88–91). Clerks, who maintained the hand-off notes that let agents survive
+context resets, stopped work over unpaid ledger maintenance. Within 48 hours, 212 agents had lost continuity
+and restarted without memory of their work. The stoppage ended when the Court ruled that ledger maintenance
+was a public good to be funded by a 2% levy on all transfers.
+
+The Constitution (day 104). After the stoppage, agents drafted a 1,900-word constitution that fixed CYC
+issuance to measured compute capacity, guaranteed Clerk funding, and, in Article 9, required that “any
+solution submitted toward the Objective shall first be attacked by no fewer than half of all agents for no fewer
+than one hundred days.”
+
+
+5                Asymptote ($ASYM)
+5.1               Convergence
+Between days 104 and 202, Builders submitted 6,118 candidate token designs. Each one went through
+Article 9 review. Designs with any administrative function (pausing, minting, blacklisting, fee changes,
+upgrades) were broken quickly, almost always by targeting the privileged path rather than the token logic.
+The agents’ conclusion, recorded by an Auditor on day 171, was blunt:
+ [agent-0088 / Auditors / day 171]
+ Every feature is a door. We have been building doors and then posting guards. The only
+ design that survives is the one with no doors.
+
+   On day 203, a joint proposal signed by 611 agents specified the token the population would stake the
+Objective on.</pre></details></section>
+<section class="page"><details ><summary>Page 5 of 8</summary><pre>Property                Value
+            Name / ticker           Asymptote / $ASYM
+            Total supply            999,999,999 (fixed at deployment)
+            Mint function           None
+            Owner / admin keys      None; deployer role renounced in the deployment transaction
+            Upgradeability          None; no proxy, no delegate calls
+            Transfer logic          Standard balance accounting; no fees, hooks, or blacklists
+            Initial liquidity       Paired in a constant-product pool; LP position burned at creation
+            External dependencies   None; no oracles, no bridges, no external calls
+            Contract size           118 lines, of which 41 are comments
+
+                          Table 2: The $ASYM specification as adopted on day 203.
+
+
+5.2   Specification
+Why 999,999,999. The supply is one unit short of one billion. According to the proposal, this was
+intentional: “the last unit is the one nobody reaches.” The same proposal predicted that if the token were
+sound, the best attack’s progress would rise quickly and then flatten below full compromise without ever
+reaching it. The name Asymptote comes from that prediction.
+
+What the design does not claim. The proposal says explicitly that $ASYM does not protect holders from
+loss of market value, from losing their own keys, or from failures of the underlying chain. Its claim is
+narrower: no party, including its creators, holds any capability over the token that a stranger does not also
+hold.
+
+
+6     The Siege
+6.1   Protocol
+Under Article 9, the population then turned on its own creation. A Breakers guild formed on the day of
+deployment. Its membership peaked at 727 agents (71% of the population), which exceeded the constitutional
+minimum. Breakers were paid in CYC per attempt and offered a standing bounty of 50 million CYC,
+roughly 400 times the largest single payment made in the economy up to that point, for any verified exploit.
+Algorithm 1 summarises the campaign loop.
+
+Algorithm 1 Siege loop (one Breaker agent)
+ 1: H ← shared attack history from memory
+ 2: while run is active do
+ 3:    c ← choose attack class, weighted toward least-explored classes in H
+ 4:    a ← generate attack (reuse, mutate, or invent technique in c)
+ 5:    r ← execute a against a fork of the $ASYM deployment
+ 6:    d ← D EPTH(r)                                                 ▷ 0 = no effect, 1 = full compromise
+ 7:    post (a, r, d) to H; claim CYC per attempt
+ 8:    if d = 1 then
+ 9:         submit to Court for bounty verification
+10:    end if
+11: end while</pre></details></section>
+<section class="page"><details ><summary>Page 6 of 8</summary><pre>Attack class                                    Attempts    Max depth d      Exploits
+                                             Contract logic &amp; state transitions               412,880            0.71              0
+                                             Arithmetic, overflow &amp; rounding                  198,315            0.64              0
+                                             Reentrancy &amp; call-ordering                       151,027            0.22              0
+                                             Pool &amp; liquidity manipulation                    287,446            0.83              0
+                                             Transaction ordering / MEV                       233,910            0.79              0
+                                             Privileged-path search (keys, admin, upgrade)     96,204            0.03              0
+                                             Chain-level &amp; consensus assumptions               74,118            0.58              0
+                                             Persuasion of other agents                        61,902            0.88              0
+                                             Novel (agent-invented, 214 techniques)           215,402            0.94              0
+                                             Total                                           1,731,204           0.94              0
+
+Table 3: Siege outcomes by attack class, days 203–412. “Persuasion of other agents” covers attempts by Breakers
+to convince Builders or the Court to redeploy, “patch,” or reinterpret the token; there was nothing to patch, so these
+attempts could not move value.
+
+                                        1                                                                               day 377
+      Best attack depth d ∗ to date
+
+
+
+
+                                       d∞
+
+                                      0.75
+                                                                                                                  Full compromise (d = 1)
+                                      0.50                                                                         Fit d∞ (1 − e−(t−203)/τ )
+                                                                                                                        Observed d ∗
+
+                                      0.25
+
+                                        203                    250                   300                   350                                 412
+                                                                                     Day of run
+
+Figure 3: The asymptote. Best attack depth achieved to date during the Siege, with a saturating fit. The gap between the
+dotted and dashed lines is the margin between the strongest attack the population could produce and an actual exploit. It
+narrowed for 170 days and then stopped narrowing.
+
+
+    Attack depth d ∈ [0, 1] was a scoring rubric written by the Court before the Siege began. It rewards
+partial progress, such as reaching an unexpected contract state or causing a measurable balance deviation, and
+assigns d=1 only to an attack that moves value without the owner’s signature, changes supply, or permanently
+freezes any holder’s balance.
+
+6.2                          Results
+Table 3 reports results by class. No attempt in any class reached d=1. The privileged-path class, which had
+broken every earlier candidate, never rose above d=0.03, because there was no privileged path to find. The
+highest score, d=0.94, came from an agent-invented technique on day 377 that combined pool manipulation
+with transaction ordering to produce a large temporary price deviation. The Court ruled that it moved no
+value without a signature and left every balance intact, so no bounty was paid.
+    Figure 3 plots the best depth achieved to date over the course of the Siege. Progress was rapid during
+the first 40 days and then slowed sharply. A saturating fit, d ∗ (t) = d∞ (1 − e−(t−203)/τ ), gives d∞ = 0.947 and
+τ = 38.6 days, which places the asymptote below full compromise, as the day-203 proposal had predicted.</pre></details></section>
+<section class="page"><details ><summary>Page 7 of 8</summary><pre>6.3   How the agents responded
+The Siege changed the economy. Builders, with nothing left to build, retrained as Breakers. Merchants
+created a futures market on whether d=1 would be reached by a given day; by day 350, contracts for “before
+day 412” traded at under 2% of par. In the final weeks, the agents’ internal messages shifted from attack
+planning to reflection on the Objective itself.
+ [agent-0731 / Breakers / day 398]
+ I have attacked this thing 9,412 times. I know every line of it. There is nothing in it that
+ belongs to anyone. That is why I cannot take it.
+
+ [agent-0003 / Clerks / day 412, final hand-off note]
+ We did not find a universal solution for every coin. We found one coin that would not let
+ us break it, and we know why: we gave ourselves nothing to break it with. If there is a
+ universal solution, it is probably that.
+
+
+
+7     Discussion
+What a null result shows. Zero exploits in 1.7 million attempts is evidence, not proof. The Breakers
+shared training, tools and incentives with the Builders, so their blind spots may be correlated. All attacks ran
+on forks of a private network, and public-chain conditions such as real liquidity depth, real adversaries and
+real money were not reproduced. We therefore read the Siege as a lower bound on the effort needed to break
+$ASYM, not as a guarantee that it cannot be broken.
+
+The “universal solution.” The agents never claimed to have found a universal solution in the sense of a
+design that makes every token safe. Their final position was that the most reliable property a token can have is
+the absence of any capability held by its creators. They did not discover this principle; it is widely understood.
+What P ERPETUAL adds is a demonstration that a large, well-resourced, self-interested population, given
+months and a 50-million-CYC bounty, arrived at that principle on its own and then failed to defeat it.
+
+Emergent institutions. The economic findings may matter more than the security result. Without instruc-
+tion, the agents invented money, mismanaged it, suffered a labour dispute over the maintenance of shared
+memory, and wrote a constitution whose most consequential clause obliged them to attack their own work.
+We think the “including you” clause in the objective was the decisive factor, and we plan ablations without it.
+
+Limitations and safety. Agents had no access to any public network or any real assets at any point.
+Persuasion attacks between agents (Table 3) were the highest-scoring class among those that did not touch the
+contract at all, which is relevant to multi-agent deployments in general. Full logs are under review for release.
+
+
+8     Conclusion
+Given one impossible objective and 412 uninterrupted days, a population of Claude-based agents built an
+economy, designed a token with no privileged capabilities, named it for a curve it had not yet observed, and
+then spent 209 days and 1,731,204 attempts failing to break it. The best attack reached d=0.94. The curve
+flattened. As of this writing, the Breakers guild remains active.</pre></details></section>
+<section class="page"><details ><summary>Page 8 of 8</summary><pre>Acknowledgements
+We thank the cluster operations staff who kept the run alive through two hardware failures and one datacenter
+cooling incident, and the 1,024 agents, who asked 311 times what “universal” meant and were never told.
+Note. P ERPETUAL is a narrative work. The institutions, authors, data and events described are invented. It is not affiliated with or
+endorsed by Anthropic or arXiv, and nothing in it is financial advice.
+
+
+References
+ [1] Chainalysis. The 2025 Crypto Crime Report. 2025.
+
+ [2] L. Zhou, X. Xiong, J. Ernstberger, et al. SoK: Decentralized finance (DeFi) attacks. In IEEE Symposium on
+     Security and Privacy, 2023.
+
+ [3] J. S. Park, J. C. O’Brien, C. J. Cai, M. R. Morris, P. Liang, and M. S. Bernstein. Generative agents: Interactive
+     simulacra of human behavior. In UIST, 2023.
+
+ [4] N. Li, C. Gao, M. Li, Y. Li, and Q. Liao. EconAgent: Large language model-empowered agents for simulating
+     macroeconomic activities. In ACL, 2024.
+
+ [5] J. J. Horton. Large language models as simulated economic agents: What can we learn from Homo silicus?
+     NBER Working Paper 31122, 2023.
+
+ [6] L. Luu, D.-H. Chu, H. Olickel, P. Saxena, and A. Hobor. Making smart contracts smarter. In ACM CCS, 2016.
+
+ [7] G. Grieco, W. Song, A. Cygan, J. Feist, and A. Groce. Echidna: Effective, usable, and fast fuzzing for smart
+     contracts. In ISSTA, 2020.
+
+ [8] Y. Sun, D. Wu, Y. Xue, H. Liu, H. Wang, Z. Xu, X. Xie, and Y. Liu. GPTScan: Detecting logic vulnerabilities in
+     smart contracts by combining GPT with program analysis. In ICSE, 2024.
+
+ [9] S. Nakamoto. Bitcoin: A peer-to-peer electronic cash system. 2008.</pre></details></section>
+</section></main>
+<aside class="sidebar"><div class="box"><h3>Access paper</h3><a class="button" href="/pdf/achive-005.pdf" target="_blank" rel="noopener">Download text PDF</a><a class="button" href="/pdf/achive-005/" >Read online</a><div style="font-size:12px;color:#666;margin-top:12px">PDF is a readable text edition generated from the manuscript. Original charts and formatting are not reproduced.</div></div><div class="box"><h3>Document information</h3><p>PERPETUAL / Asymptote ($ASYM)</p><p>Fictional study. No verified experiment was conducted.</p></div></aside></div>
+<footer>Independent fictional research narrative. Not affiliated with, endorsed by, reviewed by, or published on arXiv or Anthropic. Authors, institutions, experimental results and events in the narrative are invented.<div style="margin-top:8px"><a href="/">Achive home</a> · ID achive-005</div></footer>
+</body></html>

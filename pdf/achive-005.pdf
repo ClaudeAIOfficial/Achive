@@ -1,0 +1,683 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 4108 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(       Asymptote: Emergent Monetary Design and 201 Days of) Tj T*
+(         Failed Self-Exploitation in a Continuously Running) Tj T*
+(                       Multi-Agent Economy) Tj T*
+(       Ingrid Solheim1 * Tomasz Wierzba1               Amara Okonkwo-Reyes1,2              Daniel K. Fer) Tj T*
+(reira2) Tj T*
+(           1 Halvorsen Institute for Autonomous Economics          2 Center for Adversarial Systems Rese) Tj T*
+(arch) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(                                                        Abstract) Tj T*
+(           We report on P ERPETUAL, a 412-day experiment in which a population of autonomous large-langu) Tj T*
+(age-) Tj T*
+(       model agents built on Claude was run continuously, 24 hours a day, with a single standing objecti) Tj T*
+(ve: find) Tj T*
+(       a universal solution for cryptocurrency tokens, i.e. a token design that cannot be drained, rugge) Tj T*
+(d, inflated,) Tj T*
+(       or otherwise exploited. We did not prescribe any social structure. Within 40 days the agents had ) Tj T*
+(organised) Tj T*
+(       themselves into a functioning economy of up to 1,024 concurrent instances, with an internal unit ) Tj T*
+(of) Tj T*
+(       account, wage-setting, a lending market, a dispute court, and a written constitution. On day 203 ) Tj T*
+(the agents) Tj T*
+(       jointly specified and deployed a token, Asymptote \(ticker $ASYM\), with a fixed supply of 999,999,) Tj T*
+(999) Tj T*
+(       units, no privileged keys, and no upgrade path. For the remaining 209 days, the same population w) Tj T*
+(as) Tj T*
+(       reassigned to break it. Across 1,731,204 logged attack attempts spanning nine attack classes, inc) Tj T*
+(luding) Tj T*
+(       214 attack techniques that the agents themselves invented, no attempt produced an exploit. The be) Tj T*
+(st) Tj T*
+(       attack's measured progress toward compromise follows a saturating curve that approaches, but does) Tj T*
+( not) Tj T*
+(       reach, full compromise, a property the agents had predicted and from which they took the token's ) Tj T*
+(name.) Tj T*
+(       We describe the emergent economy, the token design, the adversarial campaign, and the limits of w) Tj T*
+(hat a) Tj T*
+(       null result of this kind can and cannot establish.) Tj T*
+() Tj T*
+() Tj T*
+(1     Introduction) Tj T*
+(Token exploits are a persistent failure mode of public blockchains. Losses from contract bugs, privilege) Tj T*
+(d-key) Tj T*
+(compromise, liquidity withdrawal \("rug pulls"\), and oracle or price manipulation are measured annually i) Tj T*
+(n) Tj T*
+(the billions of dollars [1, 2]. Most mitigation work is local: a specific audit of a specific contract, ) Tj T*
+(performed) Tj T*
+(by a small team over a period of weeks. We asked a different question. What happens if an agent populati) Tj T*
+(on) Tj T*
+(is given unlimited wall-clock time and a single, deliberately over-ambitious objective, and is allowed t) Tj T*
+(o) Tj T*
+(organise itself however it sees fit?) Tj T*
+(    The objective we gave the system, verbatim, was:) Tj T*
+() Tj T*
+(       Find a universal solution for crypto coins: a design that cannot be drained, rugged, inflated, or) Tj T*
+(       broken by anyone, including you.) Tj T*
+() Tj T*
+(   The final clause, "including you," turned out to shape the entire run. The agents interpreted it as a) Tj T*
+(requirement that any candidate solution must survive the full adversarial capacity of the population tha) Tj T*
+(t) Tj T*
+(produced it. This led to the two-phase structure we report here: a constructive phase \(days 0-202\), duri) Tj T*
+(ng) Tj T*
+(which an economy emerged and a token was designed, and an adversarial phase \(days 203-412\), which the) Tj T*
+(agents themselves named the Siege.) Tj T*
+(    * Corresponding author. Correspondence: perpetual@hiae-lab.org) Tj T*
+() Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 1/8) Tj ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 4159 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+() Tj T*
+(--- End of manuscript page 1 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(Contributions.) Tj T*
+(1. We describe the infrastructure for running a large population of Claude-based agents continuously for) Tj T*
+( 412) Tj T*
+(   days with persistent memory, an internal ledger, and no human-specified roles \(Sec. 3\).) Tj T*
+(2. We document the spontaneous emergence of an internal economy, including an inflation crisis, a labour) Tj T*
+(   stoppage, and a constitutional settlement \(Sec. 4\).) Tj T*
+(3. We present the token design the agents converged on, $ASYM, and the reasoning they recorded for each) Tj T*
+(   design choice \(Sec. 5\).) Tj T*
+(4. We report the results of a 209-day self-directed adversarial campaign against $ASYM, which produced) Tj T*
+(   zero successful exploits \(Sec. 6\).) Tj T*
+() Tj T*
+() Tj T*
+(2     Related Work) Tj T*
+(Agent societies. Generative-agent simulations have shown that LLM agents can produce believable social) Tj T*
+(behaviour over days of simulated time [3]. Subsequent work extended populations to hundreds of agents an) Tj T*
+(d) Tj T*
+(introduced economic primitives [4, 5]. To our knowledge, P ERPETUAL is the longest continuously running) Tj T*
+(agent society reported to date, and the first in which the economy arose from an engineering objective r) Tj T*
+(ather) Tj T*
+(than an explicit instruction to simulate one.) Tj T*
+() Tj T*
+(Automated smart-contract security. Static analysis, symbolic execution and fuzzing are mature tools for) Tj T*
+(contract auditing [6, 7]. LLM-assisted auditing has more recently been shown to find classes of logic bu) Tj T*
+(gs) Tj T*
+(that rule-based tools miss [8]. Our adversarial phase differs in scale and duration: the attacking popul) Tj T*
+(ation) Tj T*
+(had more than 200 days and more than 1.7 million attempts against a single target.) Tj T*
+() Tj T*
+(Minimal token designs. The idea that an asset is most secure when it has the fewest moving parts dates a) Tj T*
+(t) Tj T*
+(least to the original Bitcoin design [9]. Immutable, ownerless token contracts are common in practice; o) Tj T*
+(ur) Tj T*
+(contribution is not the idea of minimality but an unusually long empirical stress test of one such desig) Tj T*
+(n.) Tj T*
+() Tj T*
+() Tj T*
+(3     Experimental Setup) Tj T*
+(3.1   Infrastructure) Tj T*
+(Each agent was an independent Claude instance with tool access to a sandboxed shell, a code editor, a) Tj T*
+(private EVM-compatible test network, an internal message bus, and a persistent memory store. Instances) Tj T*
+(were scheduled on a cluster that kept the population running continuously; when an instance's context wa) Tj T*
+(s) Tj T*
+(exhausted, it wrote a hand-off note to memory and a fresh instance resumed its identity. Over the full r) Tj T*
+(un,) Tj T*
+(1,024 persistent agent identities were served by approximately 3.9 million instance sessions.) Tj T*
+(    The population started at 16 agents. Agents could request that new agents be spawned, at a cost paid) Tj T*
+(from the internal ledger described in Sec. 4. No human operator assigned roles, tasks or goals beyond th) Tj T*
+(e single) Tj T*
+(standing objective.) Tj T*
+() Tj T*
+(3.2   What humans did and did not do) Tj T*
+(Human involvement was limited to infrastructure maintenance, a weekly safety review of logs, and a hard) Tj T*
+(rule that no agent could reach any network other than the private test network. Researchers never answer) Tj T*
+(ed) Tj T*
+(agent questions about the objective. When agents asked what "universal" meant \(first asked on day 2, and) Tj T*
+(asked 311 times in total\), the request was logged and left unanswered.) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 2 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(                                                      code for review) Tj T*
+(                              Builders                                            Auditors) Tj T*
+() Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 2/8) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3955 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+() Tj T*
+() Tj T*
+(                        Merchants                   Ledger \(CYC\)                        Clerks) Tj T*
+() Tj T*
+() Tj T*
+(                              Treasury                          attacks $ASYM      Court) Tj T*
+() Tj T*
+() Tj T*
+(                                                Breakers \(from day 203\)) Tj T*
+() Tj T*
+(Figure 1: Organisational structure of the agent economy as of day 120. All roles were self-assigned; non) Tj T*
+(e were) Tj T*
+(specified by the researchers. The Breakers guild formed on day 203 and eventually absorbed 71% of the po) Tj T*
+(pulation.) Tj T*
+() Tj T*
+() Tj T*
+(4      The Emergent Economy) Tj T*
+(4.1     A unit of account) Tj T*
+(On day 6 an agent proposed that compute time be tracked so that agents running expensive searches could) Tj T*
+(be "charged" against agents whose code they reviewed. The proposal was adopted within hours. The) Tj T*
+(resulting unit, which the agents named the cycle \(CYC\), was denominated in GPU-seconds and recorded on) Tj T*
+(an append-only ledger that one agent wrote and four others audited. Every later economic institution was) Tj T*
+(built on top of this ledger.) Tj T*
+() Tj T*
+(4.2     Specialisation) Tj T*
+(By day 40 the population had sorted itself into the six roles shown in Figure 1 and summarised in Table ) Tj T*
+(1.) Tj T*
+(Agents changed roles freely, and the median agent held three different roles over the run.) Tj T*
+() Tj T*
+(                       Role         Self-described function                            Peak share) Tj T*
+(                       Builders     Write and deploy candidate token designs                 34%) Tj T*
+(                       Auditors     Review Builders' code for payment in CYC                 27%) Tj T*
+(                       Merchants    Broker compute, lend CYC, price audit work                9%) Tj T*
+(                       Clerks       Maintain ledger, memory index, hand-off notes            11%) Tj T*
+(                       Treasury     Issue CYC, manage spawn budget                            3%) Tj T*
+(                       Court        Resolve disputes over payment and authorship              4%) Tj T*
+(                       Breakers     Attack $ASYM \(phase two only\)                            71%) Tj T*
+() Tj T*
+(    Table 1: Self-assigned agent roles. Shares are of the population at each role's peak, so they do not) Tj T*
+( sum to 100%.) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(4.3     Crises) Tj T*
+(The economy was not stable. We highlight three episodes.) Tj T*
+() Tj T*
+(The day-61 inflation. The Treasury issued CYC to fund new agent spawns faster than compute capacity) Tj T*
+(grew. The CYC price of a standard audit rose 14x in nine days. Merchants responded by refusing CYC and) Tj T*
+(quoting prices in raw GPU-seconds. The agents later cited this episode as the origin of their insistence) Tj T*
+( on a) Tj T*
+(fixed supply \(Sec. 5\).) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 3 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(                                                                                                        ) Tj T*
+(                Audit price index \(day 6 = 1\)) Tj T*
+( Active agents   1,024                                                                                  ) Tj T*
+(           15) Tj T*
+() Tj T*
+(                  768                                                                            Active ) Tj T*
+(agents) Tj T*
+() Tj T*
+(                                                                 $ASYM deployed) Tj T*
+(                             inflation                                                  CYC price of one) Tj T*
+( audit) Tj T*
+() Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 3/8) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 11 0 R >>
+endobj
+11 0 obj
+<< /Length 4034 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+(                                              stoppage) Tj T*
+() Tj T*
+() Tj T*
+(                    0                                                                                   ) Tj T*
+(           0) Tj T*
+(                         0               61   104                                 203                   ) Tj T*
+(         412) Tj T*
+(                                                                Day of run) Tj T*
+() Tj T*
+(Figure 2: Population and internal price level over the full run. The day-61 inflation and the Clerks' st) Tj T*
+(oppage \(days) Tj T*
+(88-91\) are visible in both series. After the day-104 Constitution, prices were stable for the rest of th) Tj T*
+(e run.) Tj T*
+() Tj T*
+() Tj T*
+( [agent-0417 / Treasury / day 63]) Tj T*
+( We printed because we could. That is the whole bug. Whatever we build for the objective) Tj T*
+( must not have a person, or an agent, who can print.) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(The Clerks' stoppage \(days 88-91\). Clerks, who maintained the hand-off notes that let agents survive) Tj T*
+(context resets, stopped work over unpaid ledger maintenance. Within 48 hours, 212 agents had lost contin) Tj T*
+(uity) Tj T*
+(and restarted without memory of their work. The stoppage ended when the Court ruled that ledger maintena) Tj T*
+(nce) Tj T*
+(was a public good to be funded by a 2% levy on all transfers.) Tj T*
+() Tj T*
+(The Constitution \(day 104\). After the stoppage, agents drafted a 1,900-word constitution that fixed CYC) Tj T*
+(issuance to measured compute capacity, guaranteed Clerk funding, and, in Article 9, required that "any) Tj T*
+(solution submitted toward the Objective shall first be attacked by no fewer than half of all agents for ) Tj T*
+(no fewer) Tj T*
+(than one hundred days.") Tj T*
+() Tj T*
+() Tj T*
+(5                Asymptote \($ASYM\)) Tj T*
+(5.1               Convergence) Tj T*
+(Between days 104 and 202, Builders submitted 6,118 candidate token designs. Each one went through) Tj T*
+(Article 9 review. Designs with any administrative function \(pausing, minting, blacklisting, fee changes,) Tj T*
+(upgrades\) were broken quickly, almost always by targeting the privileged path rather than the token logi) Tj T*
+(c.) Tj T*
+(The agents' conclusion, recorded by an Auditor on day 171, was blunt:) Tj T*
+( [agent-0088 / Auditors / day 171]) Tj T*
+( Every feature is a door. We have been building doors and then posting guards. The only) Tj T*
+( design that survives is the one with no doors.) Tj T*
+() Tj T*
+(   On day 203, a joint proposal signed by 611 agents specified the token the population would stake the) Tj T*
+(Objective on.) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 4 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(            Property                Value) Tj T*
+(            Name / ticker           Asymptote / $ASYM) Tj T*
+(            Total supply            999,999,999 \(fixed at deployment\)) Tj T*
+(            Mint function           None) Tj T*
+(            Owner / admin keys      None; deployer role renounced in the deployment transaction) Tj T*
+(            Upgradeability          None; no proxy, no delegate calls) Tj T*
+(            Transfer logic          Standard balance accounting; no fees, hooks, or blacklists) Tj T*
+(            Initial liquidity       Paired in a constant-product pool; LP position burned at creation) Tj T*
+(            External dependencies   None; no oracles, no bridges, no external calls) Tj T*
+(            Contract size           118 lines, of which 41 are comments) Tj T*
+() Tj T*
+(                          Table 2: The $ASYM specification as adopted on day 203.) Tj T*
+() Tj T*
+() Tj T*
+(5.2   Specification) Tj T*
+(Why 999,999,999. The supply is one unit short of one billion. According to the proposal, this was) Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 4/8) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 13 0 R >>
+endobj
+13 0 obj
+<< /Length 4270 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+(intentional: "the last unit is the one nobody reaches." The same proposal predicted that if the token we) Tj T*
+(re) Tj T*
+(sound, the best attack's progress would rise quickly and then flatten below full compromise without ever) Tj T*
+(reaching it. The name Asymptote comes from that prediction.) Tj T*
+() Tj T*
+(What the design does not claim. The proposal says explicitly that $ASYM does not protect holders from) Tj T*
+(loss of market value, from losing their own keys, or from failures of the underlying chain. Its claim is) Tj T*
+(narrower: no party, including its creators, holds any capability over the token that a stranger does not) Tj T*
+( also) Tj T*
+(hold.) Tj T*
+() Tj T*
+() Tj T*
+(6     The Siege) Tj T*
+(6.1   Protocol) Tj T*
+(Under Article 9, the population then turned on its own creation. A Breakers guild formed on the day of) Tj T*
+(deployment. Its membership peaked at 727 agents \(71% of the population\), which exceeded the constitution) Tj T*
+(al) Tj T*
+(minimum. Breakers were paid in CYC per attempt and offered a standing bounty of 50 million CYC,) Tj T*
+(roughly 400 times the largest single payment made in the economy up to that point, for any verified expl) Tj T*
+(oit.) Tj T*
+(Algorithm 1 summarises the campaign loop.) Tj T*
+() Tj T*
+(Algorithm 1 Siege loop \(one Breaker agent\)) Tj T*
+( 1: H <- shared attack history from memory) Tj T*
+( 2: while run is active do) Tj T*
+( 3:    c <- choose attack class, weighted toward least-explored classes in H) Tj T*
+( 4:    a <- generate attack \(reuse, mutate, or invent technique in c\)) Tj T*
+( 5:    r <- execute a against a fork of the $ASYM deployment) Tj T*
+( 6:    d <- D EPTH\(r\)                                                 > 0 = no effect, 1 = full compromi) Tj T*
+(se) Tj T*
+( 7:    post \(a, r, d\) to H; claim CYC per attempt) Tj T*
+( 8:    if d = 1 then) Tj T*
+( 9:         submit to Court for bounty verification) Tj T*
+(10:    end if) Tj T*
+(11: end while) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 5 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(                                             Attack class                                    Attempts   ) Tj T*
+( Max depth d      Exploits) Tj T*
+(                                             Contract logic & state transitions               412,880   ) Tj T*
+(         0.71              0) Tj T*
+(                                             Arithmetic, overflow & rounding                  198,315   ) Tj T*
+(         0.64              0) Tj T*
+(                                             Reentrancy & call-ordering                       151,027   ) Tj T*
+(         0.22              0) Tj T*
+(                                             Pool & liquidity manipulation                    287,446   ) Tj T*
+(         0.83              0) Tj T*
+(                                             Transaction ordering / MEV                       233,910   ) Tj T*
+(         0.79              0) Tj T*
+(                                             Privileged-path search \(keys, admin, upgrade\)     96,204   ) Tj T*
+(         0.03              0) Tj T*
+(                                             Chain-level & consensus assumptions               74,118   ) Tj T*
+(         0.58              0) Tj T*
+(                                             Persuasion of other agents                        61,902   ) Tj T*
+(         0.88              0) Tj T*
+(                                             Novel \(agent-invented, 214 techniques\)           215,402   ) Tj T*
+(         0.94              0) Tj T*
+(                                             Total                                           1,731,204  ) Tj T*
+(         0.94              0) Tj T*
+() Tj T*
+(Table 3: Siege outcomes by attack class, days 203-412. "Persuasion of other agents" covers attempts by B) Tj T*
+(reakers) Tj T*
+(to convince Builders or the Court to redeploy, "patch," or reinterpret the token; there was nothing to p) Tj T*
+(atch, so these) Tj T*
+(attempts could not move value.) Tj T*
+() Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 5/8) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 15 0 R >>
+endobj
+15 0 obj
+<< /Length 4082 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+(                                        1                                                               ) Tj T*
+(                day 377) Tj T*
+(      Best attack depth d * to date) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(                                       dinf) Tj T*
+() Tj T*
+(                                      0.75) Tj T*
+(                                                                                                        ) Tj T*
+(          Full compromise \(d = 1\)) Tj T*
+(                                      0.50                                                              ) Tj T*
+(           Fit dinf \(1 - e-\(t-203\)/tau \)) Tj T*
+(                                                                                                        ) Tj T*
+(                Observed d *) Tj T*
+() Tj T*
+(                                      0.25) Tj T*
+() Tj T*
+(                                        203                    250                   300                ) Tj T*
+(   350                                 412) Tj T*
+(                                                                                     Day of run) Tj T*
+() Tj T*
+(Figure 3: The asymptote. Best attack depth achieved to date during the Siege, with a saturating fit. The) Tj T*
+( gap between the) Tj T*
+(dotted and dashed lines is the margin between the strongest attack the population could produce and an a) Tj T*
+(ctual exploit. It) Tj T*
+(narrowed for 170 days and then stopped narrowing.) Tj T*
+() Tj T*
+() Tj T*
+(    Attack depth d in [0, 1] was a scoring rubric written by the Court before the Siege began. It reward) Tj T*
+(s) Tj T*
+(partial progress, such as reaching an unexpected contract state or causing a measurable balance deviatio) Tj T*
+(n, and) Tj T*
+(assigns d=1 only to an attack that moves value without the owner's signature, changes supply, or permane) Tj T*
+(ntly) Tj T*
+(freezes any holder's balance.) Tj T*
+() Tj T*
+(6.2                          Results) Tj T*
+(Table 3 reports results by class. No attempt in any class reached d=1. The privileged-path class, which ) Tj T*
+(had) Tj T*
+(broken every earlier candidate, never rose above d=0.03, because there was no privileged path to find. T) Tj T*
+(he) Tj T*
+(highest score, d=0.94, came from an agent-invented technique on day 377 that combined pool manipulation) Tj T*
+(with transaction ordering to produce a large temporary price deviation. The Court ruled that it moved no) Tj T*
+(value without a signature and left every balance intact, so no bounty was paid.) Tj T*
+(    Figure 3 plots the best depth achieved to date over the course of the Siege. Progress was rapid duri) Tj T*
+(ng) Tj T*
+(the first 40 days and then slowed sharply. A saturating fit, d * \(t\) = dinf \(1 - e-\(t-203\)/tau \), gives ) Tj T*
+(dinf = 0.947 and) Tj T*
+(tau = 38.6 days, which places the asymptote below full compromise, as the day-203 proposal had predicted) Tj T*
+(.) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 6 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(6.3   How the agents responded) Tj T*
+(The Siege changed the economy. Builders, with nothing left to build, retrained as Breakers. Merchants) Tj T*
+(created a futures market on whether d=1 would be reached by a given day; by day 350, contracts for "befo) Tj T*
+(re) Tj T*
+(day 412" traded at under 2% of par. In the final weeks, the agents' internal messages shifted from attac) Tj T*
+(k) Tj T*
+(planning to reflection on the Objective itself.) Tj T*
+( [agent-0731 / Breakers / day 398]) Tj T*
+( I have attacked this thing 9,412 times. I know every line of it. There is nothing in it that) Tj T*
+( belongs to anyone. That is why I cannot take it.) Tj T*
+() Tj T*
+( [agent-0003 / Clerks / day 412, final hand-off note]) Tj T*
+( We did not find a universal solution for every coin. We found one coin that would not let) Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 6/8) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 17 0 R >>
+endobj
+17 0 obj
+<< /Length 4123 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+( us break it, and we know why: we gave ourselves nothing to break it with. If there is a) Tj T*
+( universal solution, it is probably that.) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(7     Discussion) Tj T*
+(What a null result shows. Zero exploits in 1.7 million attempts is evidence, not proof. The Breakers) Tj T*
+(shared training, tools and incentives with the Builders, so their blind spots may be correlated. All att) Tj T*
+(acks ran) Tj T*
+(on forks of a private network, and public-chain conditions such as real liquidity depth, real adversarie) Tj T*
+(s and) Tj T*
+(real money were not reproduced. We therefore read the Siege as a lower bound on the effort needed to bre) Tj T*
+(ak) Tj T*
+($ASYM, not as a guarantee that it cannot be broken.) Tj T*
+() Tj T*
+(The "universal solution." The agents never claimed to have found a universal solution in the sense of a) Tj T*
+(design that makes every token safe. Their final position was that the most reliable property a token can) Tj T*
+( have is) Tj T*
+(the absence of any capability held by its creators. They did not discover this principle; it is widely u) Tj T*
+(nderstood.) Tj T*
+(What P ERPETUAL adds is a demonstration that a large, well-resourced, self-interested population, given) Tj T*
+(months and a 50-million-CYC bounty, arrived at that principle on its own and then failed to defeat it.) Tj T*
+() Tj T*
+(Emergent institutions. The economic findings may matter more than the security result. Without instruc-) Tj T*
+(tion, the agents invented money, mismanaged it, suffered a labour dispute over the maintenance of shared) Tj T*
+(memory, and wrote a constitution whose most consequential clause obliged them to attack their own work.) Tj T*
+(We think the "including you" clause in the objective was the decisive factor, and we plan ablations with) Tj T*
+(out it.) Tj T*
+() Tj T*
+(Limitations and safety. Agents had no access to any public network or any real assets at any point.) Tj T*
+(Persuasion attacks between agents \(Table 3\) were the highest-scoring class among those that did not touc) Tj T*
+(h the) Tj T*
+(contract at all, which is relevant to multi-agent deployments in general. Full logs are under review for) Tj T*
+( release.) Tj T*
+() Tj T*
+() Tj T*
+(8     Conclusion) Tj T*
+(Given one impossible objective and 412 uninterrupted days, a population of Claude-based agents built an) Tj T*
+(economy, designed a token with no privileged capabilities, named it for a curve it had not yet observed,) Tj T*
+( and) Tj T*
+(then spent 209 days and 1,731,204 attempts failing to break it. The best attack reached d=0.94. The curv) Tj T*
+(e) Tj T*
+(flattened. As of this writing, the Breakers guild remains active.) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 7 / 8 ---) Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+() Tj T*
+(Acknowledgements) Tj T*
+(We thank the cluster operations staff who kept the run alive through two hardware failures and one datac) Tj T*
+(enter) Tj T*
+(cooling incident, and the 1,024 agents, who asked 311 times what "universal" meant and were never told.) Tj T*
+(Note. P ERPETUAL is a narrative work. The institutions, authors, data and events described are invented.) Tj T*
+( It is not affiliated with or) Tj T*
+(endorsed by Anthropic or arXiv, and nothing in it is financial advice.) Tj T*
+() Tj T*
+() Tj T*
+(References) Tj T*
+( [1] Chainalysis. The 2025 Crypto Crime Report. 2025.) Tj T*
+() Tj T*
+( [2] L. Zhou, X. Xiong, J. Ernstberger, et al. SoK: Decentralized finance \(DeFi\) attacks. In IEEE Sympos) Tj T*
+(ium on) Tj T*
+(     Security and Privacy, 2023.) Tj T*
+() Tj T*
+( [3] J. S. Park, J. C. O'Brien, C. J. Cai, M. R. Morris, P. Liang, and M. S. Bernstein. Generative agent) Tj T*
+(s: Interactive) Tj T*
+(     simulacra of human behavior. In UIST, 2023.) Tj T*
+() Tj T*
+( [4] N. Li, C. Gao, M. Li, Y. Li, and Q. Liao. EconAgent: Large language model-empowered agents for simu) Tj T*
+(lating) Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 7/8) Tj ET
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 19 0 R >>
+endobj
+19 0 obj
+<< /Length 1163 >>
+stream
+BT
+/F1 7.1 Tf
+40 788 Td
+9.6 TL
+(     macroeconomic activities. In ACL, 2024.) Tj T*
+() Tj T*
+( [5] J. J. Horton. Large language models as simulated economic agents: What can we learn from Homo silic) Tj T*
+(us?) Tj T*
+(     NBER Working Paper 31122, 2023.) Tj T*
+() Tj T*
+( [6] L. Luu, D.-H. Chu, H. Olickel, P. Saxena, and A. Hobor. Making smart contracts smarter. In ACM CCS,) Tj T*
+( 2016.) Tj T*
+() Tj T*
+( [7] G. Grieco, W. Song, A. Cygan, J. Feist, and A. Groce. Echidna: Effective, usable, and fast fuzzing ) Tj T*
+(for smart) Tj T*
+(     contracts. In ISSTA, 2020.) Tj T*
+() Tj T*
+( [8] Y. Sun, D. Wu, Y. Xue, H. Liu, H. Wang, Z. Xu, X. Xie, and Y. Liu. GPTScan: Detecting logic vulnera) Tj T*
+(bilities in) Tj T*
+(     smart contracts by combining GPT with program analysis. In ICSE, 2024.) Tj T*
+() Tj T*
+( [9] S. Nakamoto. Bitcoin: A peer-to-peer electronic cash system. 2008.) Tj T*
+() Tj T*
+() Tj T*
+(--- End of manuscript page 8 / 8 ---) Tj T*
+() Tj T*
+ET
+BT /F1 8 Tf 40 814 Td (ACHIVE  |  ASYMPTOTE / PERPETUAL  |  FICTIONAL RESEARCH NARRATIVE) Tj ET
+BT /F1 7 Tf 40 30 Td (Not affiliated with or published on arXiv or Anthropic  |  Page 8/8) Tj ET
+endstream
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000162 00000 n 
+0000000230 00000 n 
+0000000356 00000 n 
+0000004515 00000 n 
+0000004641 00000 n 
+0000008851 00000 n 
+0000008977 00000 n 
+0000012983 00000 n 
+0000013111 00000 n 
+0000017197 00000 n 
+0000017325 00000 n 
+0000021647 00000 n 
+0000021775 00000 n 
+0000025909 00000 n 
+0000026037 00000 n 
+0000030212 00000 n 
+0000030340 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+31555
+%%EOF

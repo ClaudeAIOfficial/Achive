@@ -1,9 +1,9 @@
-# Achive — arXiv Homepage Visual Clone
+# Achive · Independent creative research archive
 
-A static front-end recreation based on the supplied screenshot of the arXiv subject browse homepage.
+This independent site publishes creative and fictional research narratives. It is **not affiliated with, endorsed by, or published on arXiv**.
 
-Open `index.html` in a browser, or deploy the repository to Vercel as a static site.
+## Papers
+- [Asymptote ($ASYM): PERPETUAL](/abs/achive-005/). This manuscript is a fictional scenario; authors, institutions, data and events are invented. The site includes a text-only PDF reconstruction rather than the original typeset diagrams.
+- [Earlier papers](/)
 
-The category and search links go to the official arXiv website. This is not an arXiv submission service and is not affiliated with arXiv.
-
-The logo uses the official arXiv SVG URL provided by the user; internet access is required to display it.
+Deploy as a static website on Vercel, GitHub Pages or another static host.
